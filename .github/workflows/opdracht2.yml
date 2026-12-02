@@ -1,5 +1,7 @@
 name: Docker Image CI
-
+permissions:
+  actions: read
+  
 on:
   push:
     branches: [ "main" ]
