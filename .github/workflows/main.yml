@@ -1,0 +1,17 @@
+name: opdracht1
+on: 
+  workflow_dispatch:
+
+  push:
+    branches: 
+      -"main"
+
+jobs:
+  basicinfo:
+    runs-on: ubuntu-latest
+    steps:
+      - run: hostname
+      - run: whoami
+      - run: uname
+      - run: ls
+      
